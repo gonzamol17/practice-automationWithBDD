@@ -1,0 +1,76 @@
+[
+  {
+    "description": "  As a user\n  I want to navigate to the Accordions page\n  So that I can expand an accordion and see the correct title",
+    "elements": [
+      {
+        "description": "",
+        "id": "accordions-navigation;verify-accordion-levels-expand-correctly",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Verify accordion levels expand correctly",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "I am on the home page",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1712000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "I click the Accordions button",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 483000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I expand the accordion item",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 127000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "I should see the accordion title \"This is an accordion item.\"",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 24000000
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "accordions-navigation",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Accordions navigation",
+    "tags": [],
+    "uri": "cypress\\e2e\\features\\accordions.feature"
+  }
+]

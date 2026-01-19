@@ -1,0 +1,30 @@
+{
+  "name": "firstcypressprojectwithcucumber",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "popup": "npx cypress run --spec \"**/popup.feature\"",
+    "accordions": "npx cypress run --spec \"**/accordions.feature\"",
+    "accor-popup": "npm run popup && npm run accordions"
+  },
+  "cypress-cucumber-preprocessor": {
+    "json": {
+      "enabled": true,
+      "output": "cypress/cucumberReports/results.json"
+    }
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^23.2.1",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.7",
+    "cypress": "^15.7.0",
+    "cypress-file-upload": "^5.0.8",
+    "mochawesome": "^7.1.4",
+    "multiple-cucumber-html-reporter": "^3.9.3"
+  }
+}
